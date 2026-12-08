@@ -7,4 +7,10 @@
     <transfer name="ProductList">
     </transfer>
 
+    <transfer name="Customer">
+    </transfer>
+
+    <transfer name="CustomerProductListCollection">
+    </transfer>
+
 </transfers>
